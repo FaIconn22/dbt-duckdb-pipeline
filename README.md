@@ -21,7 +21,7 @@ Over ~692k real job postings, rebuilt and republished automatically on every pus
 | **dbt pipeline** | sources -> cleaned model -> insight marts | [`analytics/models`](analytics/models/) | 
 | **Data Tests** | `unique` / `not_null` on every mart grain | [`schema.yml`](analytics/models/schema.yml) |
 | **Hosted dbt docs** | lineage, descriptions, column tests | [Live docs site](https://faiconn22.github.io/dbt-duckdb-pipeline/) |
-| **Public CI** | build + test + public on every push | [Actions Workflow](https://github.com/FaIconn22/dbt-duckdb-pipeline/tree/master/.github/workflows/dbt_build.yml) | 
+| **Public CI** | build + test + public on every push | [Actions Workflow](https://github.com/FaIconn22/dbt-duckdb-pipeline/actions) | 
 | **Environments** | local `dev` vs CI `prod` targets | ['ci/profiles.yml'](ci/profiles.yml) |
 | **Published warehouse** | one `ATTACH`, queryable by anyone | [Query it](#query-the-published-warehouse) |
 
